@@ -6,7 +6,9 @@
 
   // The deal is rigged: the Ministry only deals combinations that have been written.
   // To add a report, add a line here and a matching button on the home page.
-  // image and alt: the production shown on the home-page stage when this report is dealt.
+  // image and alt: the creature's production, shown on the home-page stage when this report is dealt.
+  // Images belong to creatures: a second report with the same creature reuses its image.
+  // A problem with several reports: 'Deal again' moves to a different one each time.
   // If a report has no image yet (or the file is missing), the stage keeps the placeholder.
   var REPORTS = [
     { problem: 'Parking fines',     creature: 'Starling',      form: 'sestina',            page: 'broadside.html',
@@ -24,6 +26,9 @@
     { problem: 'Cold tea',          creature: 'Minke whale',   form: 'pantoum',            page: 'report-61.html',
       image: 'images/report-61-minke-whale.jpg',
       alt: 'Collaged paper theatre with magenta curtains: a minke whale floats in the air above the sea against an old star chart, while a second, fainter whale swims beneath the surface facing the other way.' },
+    { problem: 'Cold tea',          creature: 'House sparrow', form: 'alliterative verse', page: 'report-63.html',
+      image: 'images/report-52-sparrow.jpg',
+      alt: 'Collaged paper theatre with plum velvet curtains: a pair of house sparrows, male and female, perch on a bare branch in front of an eighteenth-century astronomical calendar wheel with a sun face at its centre, a small cloud drifting beside them.' },
     { problem: 'Litter',            creature: 'Electric eel',  form: 'free verse',         page: 'report-62.html',
       image: 'images/report-62-electric-eel.jpg',
       alt: 'Collaged paper theatre with red and gold curtains: a large eel from an old natural history plate hangs in an S-curve against an old star chart, while a smaller eel swims in the dark sea below.' },
