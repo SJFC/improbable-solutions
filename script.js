@@ -1,5 +1,6 @@
 // The Ministry of Improbable Solutions to Small Problems
-// Plain JavaScript, no dependencies. Nothing here sends or stores data.
+// Plain JavaScript, no dependencies.
+// The registers send text only (no names, no emails) to the Ministry's Google Sheet.
 
 (function () {
   'use strict';
@@ -50,6 +51,20 @@
 
   // Shown wherever a register would, in a finished site, save something.
   var PROTOTYPE_NOTE = 'Thank you. This is a prototype: nothing has been stored.';
+
+  // The Ministry's register. Paste the Google Apps Script web app URL between the quotes.
+  // While it is empty, the forms behave as a prototype and store nothing.
+  var REGISTER_URL = '';
+
+  // Sends one entry to the register. Text only: the page it came from, the choice, the words.
+  function lodge(entry, statusEl, thanks) {
+    if (!REGISTER_URL) { show(statusEl, PROTOTYPE_NOTE); return; }
+    entry.page = (location.pathname.split('/').pop() || 'index.html');
+    var body = new URLSearchParams(entry);
+    fetch(REGISTER_URL, { method: 'POST', mode: 'no-cors', body: body })
+      .then(function () { show(statusEl, thanks); })
+      .catch(function () { show(statusEl, 'The register could not be reached. Please try again later.'); });
+  }
 
   function setAll(selector, text) {
     var nodes = document.querySelectorAll(selector);
@@ -152,7 +167,7 @@
       }
       if (chosen.value === 'perfect') {
         amendmentForm.hidden = true;
-        show(objectionStatus, 'Your satisfaction has been filed.');
+        lodge({ register: 'objection', choice: 'perfect' }, objectionStatus, 'Your satisfaction has been filed.');
       } else {
         objectionStatus.hidden = true;
         amendmentForm.hidden = false;
@@ -163,7 +178,11 @@
 
     amendmentForm.addEventListener('submit', function (event) {
       event.preventDefault();
-      show(document.getElementById('amendment-status'), PROTOTYPE_NOTE);
+      var chosen = objectionForm.querySelector('input[name="objection"]:checked');
+      var words = document.getElementById('amendment').value.trim();
+      lodge({ register: 'objection', choice: chosen ? chosen.value : '', text: words },
+        document.getElementById('amendment-status'),
+        'Your objection and amendment have been lodged with the Department of Improbable Improvements.');
     });
   }
 
@@ -171,7 +190,13 @@
   if (problemForm) {
     problemForm.addEventListener('submit', function (event) {
       event.preventDefault();
-      show(document.getElementById('problem-status'), PROTOTYPE_NOTE);
+      var status = document.getElementById('problem-status');
+      var words = document.getElementById('problem').value.trim();
+      if (!words) { show(status, 'Please state a small problem.'); return; }
+      var consent = problemForm.querySelector('input[name="consent"]');
+      lodge({ register: 'problem', text: words, publish: consent && consent.checked ? 'yes' : 'no' },
+        status, 'Your small problem has been registered. The Ministry will consider it in due course.');
+      problemForm.reset();
     });
   }
 })();
