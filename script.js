@@ -54,7 +54,7 @@
 
   // The Ministry's register. Paste the Google Apps Script web app URL between the quotes.
   // While it is empty, the forms behave as a prototype and store nothing.
-  var REGISTER_URL = 'https://script.google.com/macros/s/AKfycbwreTDRXZ30_V1nsNjgHG6IJuTgK7LCD39jeJ-5v-KinxkNVHpAokL2f5_uAeXhHlBijA/exec';
+  var REGISTER_URL = 'https://script.google.com/macros/s/AKfycbwrebm8hMo1AsYa-pkNeNDWb9FyNaDnrhTW2dC8FOWtrvl79KjC7P5nodp3FzTssXFn9Q/exec';
 
   // Sends one entry to the register. Text only: the page it came from, the choice, the words.
   function lodge(entry, statusEl, thanks) {
