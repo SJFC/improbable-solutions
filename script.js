@@ -60,8 +60,8 @@
   function lodge(entry, statusEl, thanks) {
     if (!REGISTER_URL) { show(statusEl, PROTOTYPE_NOTE); return; }
     entry.page = (location.pathname.split('/').pop() || 'index.html');
-    var body = new URLSearchParams(entry);
-    fetch(REGISTER_URL, { method: 'POST', mode: 'no-cors', body: body })
+    var query = new URLSearchParams(entry).toString();
+    fetch(REGISTER_URL + '?' + query, { method: 'GET', mode: 'no-cors', cache: 'no-store' })
       .then(function () { show(statusEl, thanks); })
       .catch(function () { show(statusEl, 'The register could not be reached. Please try again later.'); });
   }
