@@ -699,3 +699,7 @@ input[type="text"] { flex: 1 1 260px; min-width: 0; min-height: 46px; padding: 0
   line-height: 1.35;
   color: var(--ink-soft);
 }
+
+/* Report 65: free verse, each line as long as what it carries. Lines never re-wrap. */
+.signage p.pocket { display: inline-block; text-align: left; }
+.signage p.pocket span { display: block; white-space: nowrap; }

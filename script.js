@@ -33,6 +33,12 @@
     { problem: 'Litter',            creature: 'Electric eel',  form: 'free verse',         page: 'report-62.html',
       image: 'images/report-62-electric-eel.jpg',
       alt: 'Collaged paper theatre with red and gold curtains: a large eel from an old natural history plate hangs in an S-curve against an old star chart, while a smaller eel swims in the dark sea below.' },
+    { problem: 'Unanswered emails', creature: 'Minke whale',   form: 'sestina',            page: 'report-64.html',
+      image: 'images/report-61-minke-whale.jpg',
+      alt: 'Collaged paper theatre with magenta curtains: a minke whale floats in the air above the sea against an old star chart, while a second, fainter whale swims beneath the surface facing the other way.' },
+    { problem: 'Small pockets',     creature: 'Anglerfish',    form: 'free verse',         page: 'report-65.html',
+      image: 'images/report-65-anglerfish.jpg',
+      alt: 'Collaged paper theatre with plum velvet curtains: a striped orange anglerfish floats in front of an old astronomical calendar wheel, its lure glowing amber, above a dark blue sea.' },
 
     // Large problems: they have crept onto the list. Dealt as usual, but a codicil refers them to Ethics.
     { problem: 'Rising sea levels', creature: 'Woodpecker',    form: 'alliterative verse', page: 'report-51.html', large: true,
