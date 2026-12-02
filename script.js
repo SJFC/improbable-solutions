@@ -39,6 +39,9 @@
     { problem: 'Small pockets',     creature: 'Anglerfish',    form: 'free verse',         page: 'report-65.html',
       image: 'images/report-65-anglerfish.jpg',
       alt: 'Collaged paper theatre with plum velvet curtains: a striped orange anglerfish floats in front of an old astronomical calendar wheel, its lure glowing amber, above a dark blue sea.' },
+    { problem: 'Scam calls',        creature: 'Hermit crab',   form: 'cyhydedd naw ban',   page: 'report-66.html',
+      image: 'images/report-55-hermit-crab.jpg',
+      alt: 'Collaged paper theatre with blue velvet curtains: a hermit crab in a striped shell sits at the centre of a ring of empty seashells floating over an old star chart, reflected upside down in the sea below.' },
 
     // Large problems: they have crept onto the list. Dealt as usual, but a codicil refers them to Ethics.
     { problem: 'Rising sea levels', creature: 'Woodpecker',    form: 'alliterative verse', page: 'report-51.html', large: true,

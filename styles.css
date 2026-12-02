@@ -703,3 +703,10 @@ input[type="text"] { flex: 1 1 260px; min-width: 0; min-height: 46px; padding: 0
 /* Report 65: free verse, each line as long as what it carries. Lines never re-wrap. */
 .signage p.pocket { display: inline-block; text-align: left; }
 .signage p.pocket span { display: block; white-space: nowrap; }
+
+/* Report 66: cyhydedd naw ban. Each nine-syllable line is one unit: it fits on one line where it can,
+   and on a phone it wraps only at the pause, with a hanging indent, so the turn is clearly part of the same line. */
+.signage:has(p.measured) { container-type: inline-size; }
+.signage p.measured { display: inline-block; text-align: left; font-size: clamp(21px, 4.9cqi, 34px); }
+.signage p.measured > span { display: block; padding-left: 1.4em; text-indent: -1.4em; }
+.signage p.measured .half { white-space: nowrap; }
