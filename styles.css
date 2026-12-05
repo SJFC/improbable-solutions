@@ -710,3 +710,9 @@ input[type="text"] { flex: 1 1 260px; min-width: 0; min-height: 46px; padding: 0
 .signage p.measured { display: inline-block; text-align: left; font-size: clamp(21px, 4.9cqi, 34px); }
 .signage p.measured > span { display: block; padding-left: 1.4em; text-indent: -1.4em; }
 .signage p.measured .half { white-space: nowrap; }
+
+/* Report 67: a pantoum in two verses, set left so the returning lines line up. Lines never break; the type scales to the sheet. */
+.signage:has(p.verses) { container-type: inline-size; }
+.signage p.verses { display: inline-block; text-align: left; font-size: clamp(17px, 6.3cqi, 30px); }
+.signage p.verses span { display: block; white-space: nowrap; }
+.signage p.verses span + span { margin-top: 0.9em; }

@@ -42,6 +42,9 @@
     { problem: 'Scam calls',        creature: 'Hermit crab',   form: 'cyhydedd naw ban',   page: 'report-66.html',
       image: 'images/report-55-hermit-crab.jpg',
       alt: 'Collaged paper theatre with blue velvet curtains: a hermit crab in a striped shell sits at the centre of a ring of empty seashells floating over an old star chart, reflected upside down in the sea below.' },
+    { problem: 'Salon titles',      creature: 'Starling',      form: 'pantoum',            page: 'report-67.html',
+      image: 'images/report-39-starling.jpg',
+      alt: 'Collaged paper theatre with indigo velvet curtains: a large iridescent starling stands in front of an eighteenth-century astronomical calendar wheel, while a stream of tiny birds pours like smoke from the sun face at its centre.' },
 
     // Large problems: they have crept onto the list. Dealt as usual, but a codicil refers them to Ethics.
     { problem: 'Rising sea levels', creature: 'Woodpecker',    form: 'alliterative verse', page: 'report-51.html', large: true,
