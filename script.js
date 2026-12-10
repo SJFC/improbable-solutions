@@ -45,9 +45,15 @@
     { problem: 'Salon titles',      creature: 'Starling',      form: 'pantoum',            page: 'report-67.html',
       image: 'images/report-39-starling.jpg',
       alt: 'Collaged paper theatre with indigo velvet curtains: a large iridescent starling stands in front of an eighteenth-century astronomical calendar wheel, while a stream of tiny birds pours like smoke from the sun face at its centre.' },
+    { problem: 'Salon titles',      creature: 'Anglerfish',    form: 'free verse',         page: 'report-70.html',
+      image: 'images/report-65-anglerfish.jpg',
+      alt: 'Collaged paper theatre with plum velvet curtains: a striped orange anglerfish floats in front of an old astronomical calendar wheel, its lure glowing amber, above a dark blue sea.' },
     { problem: 'Midwinter gifts',   creature: 'Electric eel',  form: 'sonnet',             page: 'report-68.html',
       image: 'images/report-62-electric-eel.jpg',
       alt: 'Collaged paper theatre with red and gold curtains: a large eel from an old natural history plate hangs in an S-curve against an old star chart, while a smaller eel swims in the dark sea below.' },
+    { problem: 'Midwinter gifts',   creature: 'Domestic cat',  form: 'ballad',             page: 'report-69.html',
+      image: 'images/report-54-cat.jpg',
+      alt: 'Collaged paper theatre with red and gold curtains: a large tabby cat lies stretched across the stage beneath an eighteenth-century astronomical calendar wheel with a sun face at its centre, its faint reflection in the dark blue ground below.' },
 
     // Large problems: they have crept onto the list. Dealt as usual, but a codicil refers them to Ethics.
     { problem: 'Rising sea levels', creature: 'Woodpecker',    form: 'alliterative verse', page: 'report-51.html', large: true,
