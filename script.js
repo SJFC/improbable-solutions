@@ -203,14 +203,28 @@
 
   var problemForm = document.getElementById('problem-form');
   if (problemForm) {
+    // Problems already registered during this visit, so the same one is not sent twice.
+    var REGISTERED_KEY = 'ministry-registered-problems';
+    var registered = [];
+    try { registered = JSON.parse(sessionStorage.getItem(REGISTERED_KEY) || '[]'); } catch (e) { registered = []; }
+
     problemForm.addEventListener('submit', function (event) {
       event.preventDefault();
       var status = document.getElementById('problem-status');
       var words = document.getElementById('problem').value.trim();
       if (!words) { show(status, 'Please state a small problem.'); return; }
-      var consent = problemForm.querySelector('input[name="consent"]');
-      lodge({ register: 'problem', text: words, publish: consent && consent.checked ? 'yes' : 'no' },
-        status, 'Your small problem has been registered. The Ministry will consider it in due course.');
+      var consent = problemForm.querySelector('input[name="consent"]:checked');
+      if (!consent) { show(status, 'Please tell the Ministry whether it may publish this problem.'); return; }
+      var key = words.toLowerCase().replace(/\s+/g, ' ');
+      if (registered.indexOf(key) !== -1) {
+        show(status, 'The Ministry already has this problem on file.');
+        return;
+      }
+      var answer = consent.value === 'yes' ? 'It may be published.' : 'It will be kept in the register only.';
+      lodge({ register: 'problem', text: words, publish: consent.value },
+        status, '\u201c' + words + '\u201d has been registered. ' + answer);
+      registered.push(key);
+      try { sessionStorage.setItem(REGISTERED_KEY, JSON.stringify(registered)); } catch (e) {}
       problemForm.reset();
     });
   }

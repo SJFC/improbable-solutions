@@ -50,7 +50,7 @@
       <p>This courtesy appears to have been lost in the department stores.</p>
       <p>The Department finds that midwinter gifts go wrong because what people want is hidden, and givers strike before they have found it.</p>
       <p>The Department of Potential Difference proposes a Low-Voltage Gift Exchange. Before purchasing a midwinter gift, gift-givers may send out three brief pulses, such as saying “slippers” clearly whilst watching <cite>Celebrity Traitors</cite>, and must note who twitches.</p>
-      <p><span class="head">Risks.</span> A family in Reading all sent out the same pulse while cleaning the house. Everyone twitched. One sneezed. Each of them has received five pairs of socks, and the dog has received&nbsp;six.</p>
+      <p><span class="head">Risks.</span> Auction Houses. Dust.</p>
     </div>
 
     <div class="signage">
@@ -89,11 +89,13 @@
     <form class="register" id="problem-form">
       <h2>Register a small problem</h2>
       <label class="field-label" for="problem">A small problem the Ministry should solve next</label>
-      <div class="row">
-        <input id="problem" name="problem" type="text" placeholder="e.g. missing teaspoons">
-        <button type="submit" class="btn">Register</button>
-      </div>
-      <label class="option"><input type="checkbox" name="consent">The Ministry may publish my problem without my name.</label>
+      <input id="problem" name="problem" type="text" placeholder="e.g. missing teaspoons" required>
+      <fieldset class="consent">
+        <legend>May the Ministry publish this problem, without your name?</legend>
+        <label class="option"><input type="radio" name="consent" value="yes" required>Yes, it may be published</label>
+        <label class="option"><input type="radio" name="consent" value="no" required>No, keep it in the register only</label>
+      </fieldset>
+      <button type="submit" class="btn">Register</button>
       <p class="privacy-note">The Ministry keeps only the problem you write here. No name, email or other details are collected, so please don’t include any. <a href="privacy.html">Privacy notice</a></p>
       <p class="status" id="problem-status" role="status" hidden></p>
       <p class="status">All representations will be considered. Some may be understood.</p>

@@ -716,3 +716,7 @@ input[type="text"] { flex: 1 1 260px; min-width: 0; min-height: 46px; padding: 0
 .signage p.verses { display: inline-block; text-align: left; font-size: clamp(17px, 6.3cqi, 30px); }
 .signage p.verses span { display: block; white-space: nowrap; }
 .signage p.verses span + span { margin-top: 0.9em; }
+
+/* Register a small problem: the publishing choice is asked before the button, and must be answered. */
+#problem-form > input[type="text"] { flex: none; width: 100%; }
+.register fieldset.consent legend { font-family: inherit; font-weight: 600; font-size: 17px; color: inherit; margin-bottom: 4px; }
