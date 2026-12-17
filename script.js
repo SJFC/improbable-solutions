@@ -54,6 +54,12 @@
     { problem: 'Midwinter gifts',   creature: 'Domestic cat',  form: 'ballad',             page: 'report-69.html',
       image: 'images/report-54-cat.jpg',
       alt: 'Collaged paper theatre with red and gold curtains: a large tabby cat lies stretched across the stage beneath an eighteenth-century astronomical calendar wheel with a sun face at its centre, its faint reflection in the dark blue ground below.' },
+    { problem: 'Scam calls', creature: 'House sparrow', form: 'sea ballad', page: 'report-71.html',
+      image: 'images/report-52-sparrow.jpg',
+      alt: 'Collaged paper theatre with plum velvet curtains: a pair of house sparrows, male and female, perch on a bare branch in front of an eighteenth-century astronomical calendar wheel with a sun face at its centre, a small cloud drifting beside them. Below, dark blue mountains, a cluster of purple crystals, and a deer-headed figure in a Victorian dress.' },
+    { problem: 'Overlooked cats', creature: 'Octopus', form: 'ode', page: 'report-72.html',
+      image: 'images/report-72-octopus.jpg',
+      alt: 'Collaged paper theatre with dark red velvet curtains and gold fringe: a red octopus from an old natural history plate hangs head down in front of an eighteenth-century astronomical calendar wheel, its arms rising and curling outwards like the branches of a tree. Its faint reflection spreads through the dark blue sea below, beside a thin crescent moon, and a deer-headed figure in a Victorian dress stands to the right, one hand held out.' },
 
     // Large problems: they have crept onto the list. Dealt as usual, but a codicil refers them to Ethics.
     { problem: 'Rising sea levels', creature: 'Woodpecker',    form: 'alliterative verse', page: 'report-51.html', large: true,

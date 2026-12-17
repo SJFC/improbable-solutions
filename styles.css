@@ -721,3 +721,49 @@ input[type="text"] { flex: 1 1 260px; min-width: 0; min-height: 46px; padding: 0
 /* Register a small problem: the publishing choice is asked before the button, and must be answered. */
 #problem-form > input[type="text"] { flex: none; width: 100%; }
 .register fieldset.consent legend { font-family: inherit; font-weight: 600; font-size: 17px; color: inherit; margin-bottom: 4px; }
+
+/* =========================================================
+   The guide: the one plain-spoken voice on the site.
+   Her note sits under the broadside, never on it. No red: red is for decrees.
+   ========================================================= */
+
+.guide-note {
+  width: 100%;
+  max-width: 760px;
+  display: grid;
+  grid-template-columns: 1fr 132px;
+  gap: 0 40px;
+  align-items: center;
+  padding: 0 clamp(0px, 6vw, 64px);
+}
+.guide-note > img { width: 132px; }
+.guide-words p { margin: 0; }
+.guide-words .invite {
+  font-family: var(--display);
+  font-size: 27px;
+  line-height: 1.28;
+  color: var(--indigo);
+}
+.guide-words .way { margin-top: 12px; font-size: 18px; }
+
+.guide-opening { display: grid; grid-template-columns: 1fr 168px; gap: 0 44px; align-items: center; }
+.consult .guide-opening .kicker { margin: 0 0 14px; }
+.consult .guide-opening .standfirst { margin-top: 18px; }
+.guide-opening img { width: 168px; }
+
+.form-index { list-style: none; margin: 0; padding: 18px 0; display: flex; flex-wrap: wrap; gap: 2px 24px; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+.form-index a { display: inline-block; padding: 8px 0; font-size: 18px; }
+
+.form-entry { scroll-margin-top: 24px; }
+.form-entry h2 { margin: 0 0 12px; }
+.form-entry p { margin: 0 0 1em; }
+.form-entry .in-ministry { color: var(--ink-soft); font-size: 17px; margin-bottom: .5em; }
+.form-entry .further { font-size: 17px; margin: 0; }
+
+@media (max-width: 560px) {
+  .guide-note { grid-template-columns: 1fr 84px; gap: 0 22px; }
+  .guide-note > img { width: 84px; }
+  .guide-words .invite { font-size: 23px; }
+  .guide-opening { grid-template-columns: 1fr 92px; gap: 0 18px; }
+  .guide-opening img { width: 92px; }
+}
